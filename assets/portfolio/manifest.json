@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "repo": "SecureAppLocker",
+  "updatedAt": "2026-12-11T18:21:17Z",
+  "items": [
+    {
+      "type": "image",
+      "src": "secure_app_locker_01.webp",
+      "title": "Secure App Locker Authentication UI",
+      "width": 671,
+      "height": 430,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "secure_app_locker_02.webp",
+      "title": "Locked Applications Control Panel",
+      "width": 628,
+      "height": 538,
+      "fit": "contain"
+    }
+  ]
+}
